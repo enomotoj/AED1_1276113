@@ -1,3 +1,13 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Julia Enomoto Aguiar
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1110
+Data        : 20/11/2026
+Objetivo    : criar um algoritimo para remover as cartas de uma pilha 
+Dificuldade : 
+Uso de IA   : encontrar erros de compilacao
+-------------------------------------------------------------------------- */
 #include <stdio.h>
 #include <stdlib.h>
 
