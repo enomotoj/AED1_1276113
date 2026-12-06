@@ -1,3 +1,13 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Julia Enomoto Aguiar
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1200
+Data        : 02/12/2026
+Objetivo    :
+Dificuldade : 
+Uso de IA   : compilacao do codigo e sugestoes de otmizacao e estrutura
+-------------------------------------------------------------------------- */
 
 #include <stdio.h>
 #include <stdlib.h>
