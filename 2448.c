@@ -6,7 +6,7 @@ Problema    : https://judge.beecrowd.com/pt/problems/view/2448
 Data        : 20/11/2026
 Objetivo    : criar um algoritimo para remover as cartas de uma pilha 
 Dificuldade : 
-Uso de IA   : encontrar erros de compilacao
+Uso de IA   : encontrar erros de compilacao e sugestoes
 -------------------------------------------------------------------------- */
 #define MAX 45001
 #include <stdio.h>
