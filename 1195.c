@@ -1,3 +1,13 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Júlia Enomoto Aguiar
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1195
+Data        : 01/12/2026
+Objetivo    : arvore binaria
+Dificuldade : 
+Uso de IA   : Uso de ia para encontar erro de complicao e sugestoes para organizacao e otimizacao
+-------------------------------------------------------------------------- */
 
 #include <stdio.h>
 #include <stdlib.h>
