@@ -1,4 +1,13 @@
-
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Julia Enomoto Aguiar
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1162
+Data        : 20/11/2026
+Objetivo    :  
+Dificuldade : 
+Uso de IA   : encontrar erros de compilacao e sugestoes na estrutura
+-------------------------------------------------------------------------- */
 #include <stdio.h>
 
 int main() {
